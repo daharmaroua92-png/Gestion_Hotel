@@ -1,0 +1,16 @@
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\bin\Debug\gestion hotel.exe.config
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\bin\Debug\gestion hotel.exe
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\bin\Debug\gestion hotel.pdb
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion hotel.csproj.AssemblyReference.cache
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Form1.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Properties.Resources.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion hotel.csproj.GenerateResource.cache
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion hotel.csproj.CoreCompileInputs.cache
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion hotel.exe
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion hotel.pdb
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Form2.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Catégories_de_chambres.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Clients.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Chambres.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Promotions.resources
+C:\Users\Amine\source\repos\gestion hotel\gestion hotel\obj\Debug\gestion_hotel.Gestion.Réservations.resources
