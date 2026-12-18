@@ -16,5 +16,10 @@ namespace gestion_hotel
         {
             InitializeComponent();
         }
+
+        private void maroua_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
